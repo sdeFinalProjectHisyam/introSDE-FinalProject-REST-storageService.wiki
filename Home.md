@@ -6,9 +6,13 @@ Student name: Muhamad Hisyam bin Saimin
 Email: muhamad.binsaimin@studenti.unitn.it
 
 Storage layer is responsible for handling all data related requests.<br/>
+
 Mainly, this service include persistence and retrieval related tasks.<br/>
+
 This layer sit on top of database and provide data to storage, business-logic, process-centric and lastly to the client layer. <br/>
+
 This module an talks to Local Database Service (SQLite DB) and to external API adapter (Foresmatic API and Quoteondesign API). <br/>
+
 The module use RESTful service. 
 
 **Deployed heroku link :**
